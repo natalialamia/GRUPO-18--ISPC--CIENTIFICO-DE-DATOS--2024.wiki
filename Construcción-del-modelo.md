@@ -26,7 +26,7 @@ model.add(Dense(len(class_names), activation='softmax')): Añade la capa de sali
 ## Compilación del Modelo
 model.compile(optimizer=Adam(), loss='categorical_crossentropy', metrics=['accuracy']): Compila el modelo usando el optimizador Adam, la función de pérdida categorical_crossentropy (adecuada para clasificación multiclase) y la métrica de precisión (accuracy).
 Resumen del Modelo
-#### model.summary(): Imprime un resumen del modelo, mostrando las capas, sus formas de salida, y el número de parámetros entrenables.
+model.summary(): Imprime un resumen del modelo, mostrando las capas, sus formas de salida, y el número de parámetros entrenables.
 
 ### Entrenamiento del Modelo
 El modelo se entrenó durante 30 épocas con datos de entrenamiento y validación.
